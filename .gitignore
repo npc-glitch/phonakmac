@@ -1,0 +1,13 @@
+# Personal captures (phone bug reports, Bluetooth logs) — never commit
+captures/
+*.log
+btsnoop_hci*
+bugreport*.zip
+
+# Build output
+app/build/
+tools/ble-probe/ble-probe
+tools/mixtest/mixtest
+*.zip
+
+.DS_Store
